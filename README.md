@@ -11,6 +11,7 @@ Like to read papers and solve mathmatics behind models from scratch.
 - **[Comm AI](https://commai-f4kj.onrender.com)** - : Analyzing human communication skills through text and speech interaction.
 - **[Gu Wiki](https://gu-wiki.vercel.app)** - : A Gujarati LLM and ASR system built from scratch using Wikipedia data.
 - **[GhostForm](https://github.com/aijadugar/GhostForm)** - : Fills web forms with realistic fake identities to protect users from exposing personal data.
+- **[Satbara Saathi](https://github.com/aijadugar/satbara-saathi)** - : Understand Maharashtra 7/12 (Satbara) extracts in plain Marathi / Hindi / English with user follow-ups.
 
 ## Completed work
 
