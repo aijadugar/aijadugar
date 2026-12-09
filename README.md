@@ -1,9 +1,9 @@
 # Hi, I'm Ankit 👋
 
 Love math, as a language. <br>
-Like to read papers and solve mathmatics behind models from scratch.
+Like to read and write researh papers and solve mathematics behind models from scratch.
 
-**read more:** [ankitbari.vercel.app](https://ankitbari.vercel.app/)
+**more:** [ankitbari.vercel.app](https://ankitbari.vercel.app/)
 
 ## Featured Products
 
