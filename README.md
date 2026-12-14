@@ -7,7 +7,7 @@ Like to read and write researh papers and solve mathematics behind models from s
 
 ## Research
 
-- **[Know When You Don't Know](https://huggingface.co/spaces/aijadugar/Know-When-You-Dont-Know)** - : LLMs say wrong things with the same confidence as right ones. So I built a Space where the model knows when it doesn't know.
+- **[Know When You Don't Know](https://github.com/aijadugar/Know-When-You-Don-t-Know)** [(Paper)](https://zenodo.org/records/25132644) - : LLMs say wrong things with the same confidence as right ones. So I built a Space where the model knows when it doesn't know.
 
 ## Featured Products
 
