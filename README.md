@@ -5,9 +5,12 @@ Like to read and write researh papers and solve mathematics behind models from s
 
 **more:** [ankitbari.vercel.app](https://ankitbari.vercel.app/)
 
-## Featured Products
+## Research
 
 - **[Know When You Don't Know](https://huggingface.co/spaces/aijadugar/Know-When-You-Dont-Know)** - : LLMs say wrong things with the same confidence as right ones. So I built a Space where the model knows when it doesn't know.
+
+## Featured Products
+
 - **[YAR Coin](https://yarcoin.vercel.app)** - : A decentralized incentive system powered by auctions, NFTs, DEX, and real-time governance on Sepolia.
 - **[Comm AI](https://commai-f4kj.onrender.com)** - : Analyzing human communication skills through text and speech interaction.
 - **[Gu Wiki](https://gu-wiki.vercel.app)** - : A Gujarati LLM and ASR system built from scratch using Wikipedia data.
