@@ -1,12 +1,15 @@
 name: Update Open Source Contributions
 
 on:
+  push:
+    branches:
+      - main # Trigger on every push to main for near real-time updates
   schedule:
-    - cron: '0 0 * * *' # Runs daily at midnight UTC
-  workflow_dispatch: # Allows manual triggering from the Actions tab
+    - cron: '0 * * * *' # Fallback: runs hourly to catch external repo updates
+  workflow_dispatch: # Allows manual triggering
 
 permissions:
-  contents: write # Ensures the action can commit and push changes
+  contents: write
 
 jobs:
   update-readme:
@@ -35,4 +38,4 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update open source contributions" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update contributions" && git push)
