@@ -9,6 +9,9 @@ Like to read and write researh papers and solve mathematics behind models from s
 
 - **[Know When You Don't Know](https://github.com/aijadugar/Know-When-You-Don-t-Know)** [(Paper)](https://zenodo.org/records/25132644) - : LLMs say wrong things with the same confidence as right ones. So I built a Space where the model knows when it doesn't know.
 
+## Open Sourcer
+
+
 ## Featured Products
 
 - **[YAR Coin](https://yarcoin.vercel.app)** - : A decentralized incentive system powered by auctions, NFTs, DEX, and real-time governance on Sepolia.
