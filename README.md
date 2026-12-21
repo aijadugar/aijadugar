@@ -11,6 +11,42 @@ Like to read and write researh papers and solve mathematics behind models from s
 
 ## Open Sourcer
 <!-- CONTRIBUTIONS:START -->
+
+### Open Source Contributions
+
+| Repository | Open | Merged | Closed | Recent Activity |
+| :--- | :---: | :---: | :---: | :--- |
+| [nuphos/nuphos](https://github.com/nuphos/nuphos) | 1 | 30 | 3 | @aijadugar in #7791, #7528, #7162 ... |
+| [heardlabs/heard](https://github.com/heardlabs/heard) | 2 | 6 | 3 | @aijadugar in #67, #64, #62 ... |
+| [hydra-db/hydradb-cli](https://github.com/hydra-db/hydradb-cli) | 5 | 1 | 0 | @aijadugar in #72, #86, #70 ... |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 3 | 0 | 1 | @aijadugar in #95, #91, #28 ... |
+| [AssemblyAI/assemblyai-python-sdk](https://github.com/AssemblyAI/assemblyai-python-sdk) | 3 | 0 | 1 | @aijadugar in #379, #394, #393 ... |
+
+<details>
+<summary>Show more contributions</summary>
+
+| Repository | Open | Merged | Closed | Recent Activity |
+| :--- | :---: | :---: | :---: | :--- |
+| [monid-ai/monid](https://github.com/monid-ai/monid) | 1 | 2 | 0 | @aijadugar in #256, #422, #286 |
+| [hydra-db/selfgraph](https://github.com/hydra-db/selfgraph) | 0 | 2 | 4 | @aijadugar in #1580, #1783, #1646 ... |
+| [supermemoryai/memorybench](https://github.com/supermemoryai/memorybench) | 2 | 0 | 2 | @aijadugar in #49, #54, #53 ... |
+| [hydra-db/hydradb](https://github.com/hydra-db/hydradb) | 1 | 0 | 1 | @aijadugar in #407, #315 |
+| [BAI-labs/BAI-tools](https://github.com/BAI-labs/BAI-tools) | 1 | 0 | 0 | @aijadugar in #14 |
+| [usenaive/naive-starter-template](https://github.com/usenaive/naive-starter-template) | 1 | 0 | 0 | @aijadugar in #2 |
+| [AshwikaSrun/naya](https://github.com/AshwikaSrun/naya) | 1 | 0 | 0 | @aijadugar in #1 |
+| [basedosdados/sdk](https://github.com/basedosdados/sdk) | 0 | 1 | 0 | @aijadugar in #1780 |
+| [perplexityai/search_evals](https://github.com/perplexityai/search_evals) | 1 | 0 | 0 | @aijadugar in #12 |
+| [nityanandmathur/pipscope](https://github.com/nityanandmathur/pipscope) | 0 | 1 | 0 | @aijadugar in #1 |
+| [ipython/ipython](https://github.com/ipython/ipython) | 0 | 0 | 1 | @aijadugar in #15032 |
+| [huggingface/transformers](https://github.com/huggingface/transformers) | 0 | 0 | 6 | @aijadugar in #41698, #41879, #41851 ... |
+| [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | 0 | 0 | 1 | @aijadugar in #4922 |
+| [elevenlabs/elevenlabs-python](https://github.com/elevenlabs/elevenlabs-python) | 0 | 0 | 2 | @aijadugar in #709, #704 |
+| [home-assistant/core](https://github.com/home-assistant/core) | 0 | 0 | 2 | @aijadugar in #154970, #154878 |
+| [alan-turing-institute/autoemulate](https://github.com/alan-turing-institute/autoemulate) | 0 | 0 | 1 | @aijadugar in #842 |
+| [python/.github](https://github.com/python/.github) | 0 | 0 | 1 | @aijadugar in #11 |
+
+</details>
+
 <!-- CONTRIBUTIONS:END -->
 
 ## Featured Products
