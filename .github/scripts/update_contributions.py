@@ -102,7 +102,7 @@ def generate_markdown():
         lines.append(f"| {repo_link} | {open_link} | {merged_link} | {issues_link} | {recent_str} |")
 
     lines.append("")
-    lines.append(f"View all: [Open PRs](https://github.com/pulls?q=author:{USERNAME}+is:open) | [Merged PRs](https://github.com/pulls?q=author:{USERNAME}+is:merged)")
+    lines.append(f"view all: [Open PRs](https://github.com/pulls?q=author:{USERNAME}+is:open) | [Merged PRs](https://github.com/pulls?q=author:{USERNAME}+is:merged)")
 
     return "\n".join(lines)
 
