@@ -22,8 +22,6 @@ Like to read and write researh papers and solve mathematics behind models from s
 | [basedosdados/sdk](https://github.com/basedosdados/sdk) | [0](https://github.com/basedosdados/sdk/pulls?q=is%3Aopen+author%3Aaijadugar) | [1](https://github.com/basedosdados/sdk/pulls?q=is%3Amerged+author%3Aaijadugar) | [0](https://github.com/basedosdados/sdk/issues?q=is%3Aissue+author%3Aaijadugar) | [#1780](https://github.com/basedosdados/sdk/pull/1780) |
 | [nityanandmathur/pipscope](https://github.com/nityanandmathur/pipscope) | [0](https://github.com/nityanandmathur/pipscope/pulls?q=is%3Aopen+author%3Aaijadugar) | [1](https://github.com/nityanandmathur/pipscope/pulls?q=is%3Amerged+author%3Aaijadugar) | [0](https://github.com/nityanandmathur/pipscope/issues?q=is%3Aissue+author%3Aaijadugar) | [#1](https://github.com/nityanandmathur/pipscope/pull/1) |
 
-**view all**: [Open PRs](https://github.com/pulls?q=author:aijadugar+is:open) | [Merged PRs](https://github.com/pulls?q=author:aijadugar+is:merged)
-
 <!-- CONTRIBUTIONS:END -->
 
 ## Featured Products
