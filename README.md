@@ -8,6 +8,7 @@ Like to read and write researh papers and solve mathematics behind models from s
 ## Research
 
 - **[Know When You Don't Know](https://github.com/aijadugar/Know-When-You-Don-t-Know)** [(Paper)](https://zenodo.org/records/25132644) - : LLMs say wrong things with the same confidence as right ones. So I built a Space where the model knows when it doesn't know.
+- **[Question Only Probes Multihop](https://github.com/aijadugar/question-only-probes-multihop)** [(Paper)](https://zenodo.org/records/25597717) - : It trains a linear probe on the hidden state at the last prompt token (before any answer) on TriviaQA only, tests it unchanged on three multi-hop sets, and compares it with answer-token probes, log-prob, entropy, semantic entropy, self-consistency, verbalized confidence and P(True).
 
 ## Open Sourcer
 <!-- CONTRIBUTIONS:START -->
