@@ -40,14 +40,14 @@ def generate_markdown():
     repos = defaultdict(lambda: {
         "open_prs": 0,
         "merged_prs": 0,
-        "issues_opened": 0,
+        "open_issues": 0,
         "activity": [],
         "repo_url": ""
     })
 
     # Fetch PRs and Issues separately for accurate counting
     prs = fetch_github_items(f"type:pr author:{USERNAME} -user:{USERNAME}", token)
-    issues = fetch_github_items(f"type:issue author:{USERNAME} -user:{USERNAME}", token)
+    issues = fetch_github_items(f"type:issue state:open author:{USERNAME} -user:{USERNAME}", token)
 
     for pr in prs:
         repo_full_name = pr["repository_url"].replace("https://api.github.com/repos/", "")
@@ -67,7 +67,7 @@ def generate_markdown():
     for issue in issues:
         repo_full_name = issue["repository_url"].replace("https://api.github.com/repos/", "")
         repos[repo_full_name]["repo_url"] = issue["repository_url"].replace("api.github.com/repos", "github.com")
-        repos[repo_full_name]["issues_opened"] += 1
+        repos[repo_full_name]["open_issues"] += 1
         
         repos[repo_full_name]["activity"].append({
             "number": issue["number"],
@@ -75,15 +75,15 @@ def generate_markdown():
             "updated_at": issue["updated_at"]
         })
 
-    # Sort descending by issues opened, then merged PRs, then open PRs
+    # Sort descending by open issues, then merged PRs, then open PRs
     sorted_repos = sorted(
         repos.items(),
-        key=lambda x: (x[1]["issues_opened"], x[1]["merged_prs"], x[1]["open_prs"]),
+        key=lambda x: (x[1]["open_issues"], x[1]["merged_prs"], x[1]["open_prs"]),
         reverse=True
     )[:7]  # Top 7 only
 
     lines = []
-    lines.append("| Repository | Open PRs | Merged PRs | Issues Opened | Recent Activity |")
+    lines.append("| Repository | Open PRs | Merged PRs | Open Issues | Recent Activity |")
     lines.append("| :--- | :---: | :---: | :---: | :--- |")
 
     for repo_name, data in sorted_repos:
@@ -92,7 +92,7 @@ def generate_markdown():
         # Clickable counts linking to filtered GitHub search for that specific repo
         open_link = f"[{data['open_prs']}](https://github.com/{repo_name}/pulls?q=is%3Apr+is%3Aopen+author%3A{USERNAME})"
         merged_link = f"[{data['merged_prs']}](https://github.com/{repo_name}/pulls?q=is%3Apr+is%3Amerged+author%3A{USERNAME})"
-        issues_link = f"[{data['issues_opened']}](https://github.com/{repo_name}/issues?q=is%3Aissue+author%3A{USERNAME})"
+        issues_link = f"[{data['open_issues']}](https://github.com/{repo_name}/issues?q=is%3Aissue+is%3Aopen+author%3A{USERNAME})"
         
         # Sort activity by most recent and take top 3
         recent = sorted(data["activity"], key=lambda x: x["updated_at"], reverse=True)[:3]
